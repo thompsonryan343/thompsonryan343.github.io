@@ -1,1 +1,1 @@
-Sitemap: https://thompsonryan343.github.io/DS250/sitemap.xml
+Sitemap: https://thompsonryan343.github.io/sitemap.xml
