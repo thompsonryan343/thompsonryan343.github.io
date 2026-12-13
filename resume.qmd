@@ -1,91 +1,57 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Ryan Thompson's Resume"
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Ryan Thompson
+
+Accounting student at BYU-Idaho with a focus on financial analysis and data.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:thompsonryan343@gmail.com">thompsonryan343@gmail.com</a>
+| <a href="https://www.linkedin.com/in/ryan-thompson-467b0a2b4/">LinkedIn</a>
+| <a href="https://github.com/thompsonryan343">GitHub</a>
 </div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Jan 2024 - Apr 2027`
+__Brigham Young University - Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor of Science in Accounting
+- GPA 3.7
 
-- Sizar
+## Experience
 
-`1667 - death`
-__Trinity College, Cambridge__
+`Sep 2025 - Current`
+__Financial Accounting Intern__, Mountain Country Management, Idaho Falls, ID
 
-- Fellow
+- Managed bookkeeping for multiple companies, including reconciliation and financial reporting over all entities ensuring 100% accuracy
+- Developed Excel-based financial schedules and automation tools (pivot tables, formulas, and templates) to improve efficiency and reporting precision
+- Performed daily AR and AP reports and revamped the expense process to reconcile to QuickBooks
 
+`Aug 2024 - Sep 2025`
+__Member Experience Agent__, Mountain America Credit Union, Rexburg, ID
 
+- Generated creative, personalized banking solutions for 40–60 members daily, improving service quality and overall member experience
+- Controlled daily operational tasks in core banking systems, supporting customer service requests each day
+- Demonstrated strong ownership of member relationships, providing proactive support and personalized service
 
-## Awards
+`Jul 2021 - Dec 2021, Apr 2023 - Dec 2023`
+__Install Administrator__, Cool Air Mechanical, Marietta, GA
 
-`2012`
-President, *Royal Society*, London, UK
+- Fabricated and processed documents for customer HVAC installs
+- Coordinated with external partners, including Home Depot and Costco, while navigating multiple systems to support smooth operations and resolve issues
+- Processed invoices and payments accurately and efficiently, ensuring timely and organized financial transactions
 
-Associate, *French Academy of Science*, Paris, France
+`Jun 2017 - May 2020`
+__Waiter / Quality Assurance__, Chick-fil-A Dwarf House, Woodstock, GA
 
+- Instructed in multiple areas of the restaurant during peak hours to maintain smooth operations and guest satisfaction
+- Maintained high service standards by delivering reliable, customer-focused assistance
+- Managed cash drawer counts, payment processing, and end-of-shift balancing
 
+## Skills
 
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- **Accounting & Finance:** Excel, Financial Analysis, Financial Ratios
+- **Data:** SQL, Python, Data Analysis
+- **Visualization:** Tableau, Power BI, Data Visualization, Chart Creation
